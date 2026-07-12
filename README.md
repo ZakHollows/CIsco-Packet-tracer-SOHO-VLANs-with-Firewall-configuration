@@ -31,13 +31,14 @@ After reviewing Switch CLI entered commands, a mis type was found setting the in
 <img width="1207" height="709" alt="Screenshot 2026-07-12 103430" src="https://github.com/user-attachments/assets/ab25c5b5-105c-413d-ac4c-ae9a6e7ac66b" />
 
 Firewall configuration requiring to set static IP addressing for Office Router and ISP Router connections.
-<img width="1205" height="742" alt="Screenshot 2026-07-12 104442" src="https://github.com/user-attachments/assets/cf7473e7-89f4-4046-a81a-b766fd177d8d" />
-<img width="1203" height="744" alt="Screenshot 2026-07-12 104249" src="https://github.com/user-attachments/assets/6659b485-021e-47c4-ad05-af317ea371f1" />
+<img width="1203" height="744" alt="Screenshot 2026-07-12 104249" src="https://github.com/user-attachments/assets/aa8f36e6-545c-4f50-ae89-6eb24bee756b" />
+<img width="1205" height="742" alt="Screenshot 2026-07-12 104442" src="https://github.com/user-attachments/assets/e16a4630-e4ef-4eba-ac6d-f765b1b12d6f" />
 
 Troubleshooting connection issues between Office Router, Firewall and ISP Router.
 Checking established connections both VLANs and router physical connections and IP addressing. Checking previous commands showed 1 incorrect entry for IP addressing, as well as configuration missed on ISP router for IP addressing. Once corrected all connections were verified and network segementation correctly implemented.
-<img width="1199" height="555" alt="Screenshot 2026-07-12 111134" src="https://github.com/user-attachments/assets/8dbd1370-654d-45cf-b924-63c6c32392c5" />
-<img width="1190" height="712" alt="Screenshot 2026-07-12 110841" src="https://github.com/user-attachments/assets/ce9d3297-9023-495e-9539-3fbf12eb9bb6" />
-<img width="1197" height="178" alt="Screenshot 2026-07-12 104558" src="https://github.com/user-attachments/assets/9649b5b4-e899-47ca-8168-a22f144db51e" />
+<img width="1197" height="178" alt="Screenshot 2026-07-12 104558" src="https://github.com/user-attachments/assets/7b0645b9-30ba-41a8-8259-d4d9329582d0" />
+<img width="1190" height="712" alt="Screenshot 2026-07-12 110841" src="https://github.com/user-attachments/assets/7dd4a20b-1dd6-49eb-ab66-ab9ed9829cc9" />
+<img width="1199" height="555" alt="Screenshot 2026-07-12 111134" src="https://github.com/user-attachments/assets/21efcf12-dc3a-4897-bf82-90ba5359a785" />
+
 
 This was very valuable exercise to use own critical thinking to find solutions, and checking previous work instead of scrapping whole systems to start a fresh.
